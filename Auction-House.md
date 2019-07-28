@@ -14,4 +14,4 @@ AuctionHouse allows players to list items for sale on an auction house accessibl
 * `/ah cancel` - cancel all your auctions
 * `/ah return` - return all your cancelled/expired items
 
-Disclaimer: The contents of this page are a modified version of the original Auction House Spigot [page](https://www.spigotmc.org/resources/auctionhouse.61836/).
+_Disclaimer: The contents of this page are a modified version of the original Auction House Spigot [page](https://www.spigotmc.org/resources/auctionhouse.61836/)._
