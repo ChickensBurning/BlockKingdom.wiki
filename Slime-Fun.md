@@ -1,3 +1,4 @@
+![](https://proxy.duckduckgo.com/iu/?u=https%3A%2F%2Fstatic.planetminecraft.com%2Ffiles%2Fresource_media%2Fscreenshot%2F1916%2Funtitled-1555304091.png&f=1)
 # Weapons
 ## Grandma's walking stick
 Just a stick. Enchanted with Knockback II.
