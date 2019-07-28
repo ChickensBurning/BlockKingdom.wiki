@@ -1,5 +1,5 @@
-# Towny
-## Starting a Town
+Towny
+# Starting a Town
 Mayors start towns using the command /town new {townname}. The townblock they are standing in will be the home block for the town, the exact spot/position will be the spawn point for the town.
 
 More townblocks can be claimed using /town claim. These townblocks need to be directly adjacent to already claimed townblocks.
@@ -14,11 +14,10 @@ Mayors can set their towns to open using /town toggle open. A player who isn't i
 When residents join towns they increase the number of townblocks accessible to the mayor for claiming.
 Plot System of Land Ownership
 
-## Town Blocks
+# Town Blocks
 Towny provides a server admin a hands-off approach to block-protection. Block protection is broken down into plots of land, called townblocks, which by default are 16x16x256 (the full height of the world.) Townblocks are claimed by town mayors who can then sell/give individual plots to their town's residents.
-Town Block Size
 
-### Buying Townblocks
+## Buying Townblocks
 Mayors can buy townblocks using /town buy bonus {amount}. An admin can set a maximum limit on how many townblocks a town can buy in the config.yml at max_purchased_blocks: '0'. The price of a bought townblock is also set in the config.yml at price_purchased_bonus_townblock: '25.0'.
 Using this feature, mayors can grow their town without needing new residents.
 Plot Types
@@ -43,7 +42,7 @@ Arena Plots
 Arena plots are designated with /plot set arena.
 PVP is on all the time in arena plots as well as friendly-fire damage. Town health regen is also disabled in arena plots.
 
-### Embassy Plots
+## Embassy Plots
 Embassy plots are designated with /plot set embassy
 A mayor can use /town set embassyprice {$$} to set how much embassy plots are sold at by default. This can be overriden when a mayor puts the actual plot up for sale with /plot forsale {$$}.
 A mayor can also charge an additional embassytax with /town set embassytax {$$}. This tax is charged in addition to the normal plottax.
@@ -51,7 +50,7 @@ An embassy plot can be bought by any player, whether they are in a town or not. 
 Embassy plots can also be changed into shop plots, allowing for larger shop towns, where many different towns' players can set up shops.
 When a player leaves a town they do not lose ownership of their plots if those plots are set to be Embassy plots.
 
-### Wilds Plots
+## Wilds Plots
 Wilds plots are designated with /plot set wilds
 A wilds plot allows residents to destroy the blocks found on the wild ignore ID list. This includes ores, trees, flowers, mushrooms and other harvestable blocks by default. It does not include stone, dirt, grass and other terrain blocks.
 
@@ -84,7 +83,7 @@ Jail plots are designated with /plot set jail
     Jailed players show their jailed status in the /res [playername] screen, along with the town they are jailed in.
     It is suggested you make a new town rank in the townyperms.yml called Sheriff, and give that rank the towny.command.town.toggle.jail node. Newly generated townyperms.yml files will contain this rank by default.
 
-### Farm Plots
+## Farm Plots
 Farm plots are designated with /plot set farm
 
 A Farm plot players to only build/destroy blocks designated in the Towny Config.yml at global_town_settings.farm_plot_allow_blocks. By default this list includes "LONG_GRASS, DOUBLE_PLANT, YELLOW_FLOWER, RED_ROSE, PUMPKIN_STEM, MELON_STEM, BEETROOT_BLOCK, CARROT, POTATO, CROPS, MELON_BLOCK, PUMPKIN".
