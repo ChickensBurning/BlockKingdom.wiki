@@ -472,3 +472,5 @@ Points in war given for the following:
     A nation knocked out of the war: 100
 
 Towny war ends when there is only one nation who's Home Block has not been conquered or when the admin toggles war off. Although the townblocks are restored at the end of war, the damage from any griefing is permanent.
+
+Disclaimer: The contents of this page are a modified version of the original Towny wiki provided by [Palmergames](http://towny.palmergames.com).
