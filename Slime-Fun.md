@@ -49,48 +49,42 @@ There are a total of 3 Backpack Variants.
 
 # Food
 ## Fortune Cookie
-Tells you stuff about your future. Can you trust it ?
+Tells you stuff about your future. Can you trust it?
 
 ## Beef Jerky
-Must be crafted in an Oven.
-Better than the vanilla cooked Beef.
-Magic Sugar
+Must be crafted in an Oven. Better than the vanilla cooked Beef.
 
-Gives you a Speed effect for 30 seconds. Magic !
-Monster Jerky
+## Magic Sugar
+Gives you a Speed effect for 30 seconds. Magic!
 
-Must be crafted in an Oven.
-A Rotten Flesh without the hunger effect.
-Baked Bread
+## Monster Jerky
+Must be crafted in an Oven.A Rotten Flesh without the hunger effect.
 
-Must be crafted in an Oven.
-Replaces the vanilla bread if enabled.
-Grilled Cheese
+## Baked Bread
+Must be crafted in an Oven. Replaces the vanilla bread if enabled.
 
-Must be crafted in an Oven.
-Fills your hunger bar.
-Buttered Potato
+## Grilled Cheese
+Must be crafted in an Oven. Fills your hunger bar.
 
-Must be crafted in an Oven.
-Fills your hunger bar.
-Juice
+## Buttered Potato
+Must be crafted in an Oven. Fills your hunger bar.
 
+## Juice
 There are 4 varients of Juice:
-
     Apple Juice
     Melon Juice
     Carrot Juice
-    All these types of Juices fill up 5 hunger bars.
-    And then there is also a special Juice which gives you Absorption:
+All these types of Juices fill up 5 hunger bars.
+And then there is also a special Juice which gives you Absorption:
     Golden Apple Juice 
 
-http://i.imgur.com/FidbLJ5.png Machines
-
+# Machines
 Every machine is a multiblock structure. Almost machines are activated with a right-click on the fence.
-Enhanced Crafting Table
 
+## Enhanced Crafting Table
 A Workbench which is required to craft most Slimefun Items.
-Grind Stone
+
+## Grind Stone
 
 Grinds items for more Efficiency. Transforms items into others.
 You can get Magical and Ender Lumps, and Wheat Flour with it.
@@ -528,108 +522,97 @@ Talisman of the Wizard
 
 Allows you to obtain Fortune Level 4/5.
 Has also a chance to lower the Level of some enchantments on your item.
-Not consumable
-Metals
 
-These Items are just Metals that are used for Crafting.
-Those Ingots have to be crafted in a Smeltery.
+# Not consumable
+## Metals
+These Items are just Metals that are used for Crafting. Those Ingots have to be crafted in a Smeltery.
+* Copper Ingot
+* Tin Ingot
+* Zinc Ingot
+* Lead Ingot
+* Magnesium Ingot
+* Silver Ingot
+* Aluminum Ingot
+* Gold Ingot (4k - 24k Carat)
 
-    Copper Ingot
-    Tin Ingot
-    Zinc Ingot
-    Lead Ingot
-    Magnesium Ingot
-    Silver Ingot
-    Aluminum Ingot
-    Gold Ingot (4k - 24k Carat)
+## Alloys
+These Items are just Alloys that are used for Crafting. Those Ingots have to be crafted in a Smeltery.
+* Reinforced Alloy Ingot
+* Hardened Metal
+* Damascus Steel Ingot
+* Steel Ingot
+* Bronze Ingot
+* Duralumin Ingot
+* Billon Ingot
+* Brass Ingot
+* Aluminum Brass Ingot
+* Aluminum Bronze Ingot
+* Corinthian Bronze Ingot
+* Redstone Alloy Ingot
+* Solder Ingot
+* Ferrosilicon
+* Gilded Iron
+* Nickel Ingot
+* Cobalt Ingot
 
-Alloys
-
-These Items are just Alloys that are used for Crafting.
-Those Ingots have to be crafted in a Smeltery.
-
-    Reinforced Alloy Ingot
-    Hardened Metal
-    Damascus Steel Ingot
-    Steel Ingot
-    Bronze Ingot
-    Duralumin Ingot
-    Billon Ingot
-    Brass Ingot
-    Aluminum Brass Ingot
-    Aluminum Bronze Ingot
-    Corinthian Bronze Ingot
-    Redstone Alloy Ingot
-    Solder Ingot
-    Ferrosilicon
-    Gilded Iron
-    Nickel Ingot
-    Cobalt Ingot
-
-Synthetic Gems
-
+## Synthetic Gems
 These Items are just Gems that are used for Crafting.
+* Synthetic Sapphire
+* Synthetic Diamond
+* Synthetic Emerald
+* Carbonado
 
-    Synthetic Sapphire
-    Synthetic Diamond
-    Synthetic Emerald
-    Carbonado
-
-Food Ingredients
-
-    Wheat Flour
-    Salt
-    Heavy Cream
-    Cheese
-    Grilled Cheese
-    Butter
+## Food Ingredients
+* Wheat Flour
+* Salt
+* Heavy Cream
+* Cheese
+* Grilled Cheese
+* Butter
 
 Other Resources
+* Sulfate
+* Silicon
+* Carbon
+* Uranium - Highly Radioactive
+* Redstone dust
+* Quartz 
 
-    Sulfate
-    Silicon
-    Carbon
-    Uranium - Highly Radioactive
-    Redstone dust
-    Quartz 
-
-Crafting Components
-
+# Crafting Components
 These items are only used for crafting purposes.
-
-    Basic Circuit Board
-    Advanced Circuit Board
-    Steel Plate
-    Steel Thruster
-    Power Crystal
-    Magical Lump
-    Ender Lump
-    Necrotic Skull
-    Essence of Afterlife
-    Magical Book Cover
-    Lava Crystal
-    Common Talisman
-    Raw Carbonado
-    Compressed Carbon
-    Carbon Chunk
-    Stone Chunk
-    Hook
-    Chain
-    Sifted Ore
-    Crushed Ore
-    Pulverized Ore
-    Pure Ore Cluster
-    Tiny Pile of Uranium
-    Small Chunk of Uranium - Radioactive
-    Cloth
-    Can
-    Magnet
-    Gold Block (24-Carat)
-    Electro Magnet
-    Heating Coil
-    Reinforced Plate
-    Hardened Glass
-    Solar Array
-    GPS Antenna
-    GPS Module
-    Cooling Unit
+*Basic Circuit Board
+*Advanced Circuit Board
+*Steel Plate
+*Steel Thruster
+*Power Crystal
+*Magical Lump
+*Ender Lump
+*Necrotic Skull
+*Essence of Afterlife
+*Magical Book Cover
+*Lava Crystal
+*Common Talisman
+*Raw Carbonado
+*Compressed Carbon
+*Carbon Chunk
+*Stone Chunk
+*Hook
+*Chain
+*Sifted Ore
+*Crushed Ore
+*Pulverized Ore
+*Pure Ore Cluster
+*Tiny Pile of Uranium
+*Small Chunk of Uranium - Radioactive
+*Cloth
+*Can
+*Magnet
+*Gold Block (24-Carat)
+*Electro Magnet
+*Heating Coil
+*Reinforced Plate
+*Hardened Glass
+*Solar Array
+*GPS Antenna
+*GPS Module
+*Cooling Unit
