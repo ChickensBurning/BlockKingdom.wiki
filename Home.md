@@ -1,2 +1,3 @@
 ![](http://blockkingdom.org/img/logo.png)
 # Wiki
+Welcome to the BlockKingdom wiki! This is your one stop shop for all the information you may need while playing on our server. Use the sidebar on the right to navigate through our various plugin wiki pages. If you are unable to find the information you need please do not hesitate to request we add the information by creating an issue ticket [here](https://github.com/ChickensBurning/BlockKingdom/issues).
