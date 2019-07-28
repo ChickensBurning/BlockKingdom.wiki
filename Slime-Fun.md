@@ -88,48 +88,50 @@ A Workbench which is required to craft most Slimefun Items.
 
 Grinds items for more Efficiency. Transforms items into others.
 You can get Magical and Ender Lumps, and Wheat Flour with it.
-Armor Forge
 
+## Armor Forge
 Used to create armors.
-Ore Crusher
 
+## Ore Crusher
 Used to create Iron/Gold Dust from their Ore or Sulfate from Netherrack.
-Smeltery
 
+## Smeltery
 Acts as a high-temperature Furnace for Metals.
 It converts Dusts into Ingots and is used to create Alloys or some Synthetic Gems.
 The fire under the Smeltery has a chance to be consumed when being used.
-Compressor
 
+## Compressor
 Compresses items.
 Used to create Carbon and various other Items.
-Pressure Chamber
 
+
+## Pressure Chamber
 Compresses items even more.
 Used to create Synthetic Diamond and various other Items.
-Magic Workbench
 
+## Magic Workbench
 Used to magical Items or Components.
 Also required in Order to craft Talismans.
-Ore Washer
 
+## Ore Washer
 Washes Sifted Ore to filter Ores.
 Used to create various Ore Dusts.
-Saw Mill
 
+## Saw Mill
 Allows you to get 8 planks from 1 log.
-Composter
 
+## Composter
 Converts various materials over time.
-Charging Station
 
+## Charging Station
 Used to charge chargable Items using energy.
 Put what you want to charge in the top slot of the furnace, and the item you want to draw the energy from in the bottom slot.
 Then, click the fence to transfer the Energy.
-Solar Panel
 
+## Solar Panel
 Used in machines as a generator to create Energy.
-Digital Miner
+
+## Digital Miner
 
 Digs out ores from the ground.
 Radius: 8x8
@@ -137,26 +139,31 @@ Advanced Digital Miner
 
 Digs out ores from the ground and crushes them into Dust.
 Radius: 12x12
-Automated Panning Machine
+
+## Automated Panning Machine
 
 Works like the Gold Pan but as a MultiBlock.
 Just right click it with Gravel and see what you get...
-Crucible
+
+## Crucible
 
 Right click the Dispenser with a bunch of Cobblestone and
 it will turn it into Lava :o
-Juicer
+
+## Juicer
 
 Used to create Juice.
 Put in the ingredient and right click the fence.
-Soul Forge
+
+## Soul Forge
 
 Used to repair broken spawners.
 
     Broken Spawners are dropped when breaking a spawner with the Pickaxe of Containment.
     Placing a Broken Spawner on a Soul Forge will repair the block, changing it into a Reinforced Spawner. 
 
-Enhanced Furnaces
+
+## Enhanced Furnaces
 
 Enhanced furnaces come with various tiers,
 each tier increases the speed, the fuel efficiency
@@ -182,19 +189,22 @@ of dealing with the following Items:
     Cobblestone -> Gravel
     Sifted Ore -> Dust
 
-Autonomous Panning Machine
+
+## Autonomous Panning Machine
 
 This machine is a smaller version of the Automated Panning Machine.
 And if its facing an Inventory and receives a redstone signal, it will pan any
 Gravel in the Machine's Inventory.
-Autonomous Smelter
+
+## Autonomous Smelter
 
 This machine is a smaller Version of a Smeltery.
 It requires no fire and therefore is unable to create Alloys.
 However it is capable of smelting Dusts into Ingots.
 Simply give it a redstone signal and make sure its facing
 and Inventory.
-Teleporter
+
+## Teleporter
 
 Place down a Teleporter and insert a GPS Transmission Module.
 If you have at least 3 Satellites online, you can teleport to one of your 20 Waypoints.
@@ -206,63 +216,78 @@ Damascus Armor
 
 Crafted with Damascus Steel Ingot.
 Unbreaking IV and Protection IV enchantments.
-Reinforced Armor
+
+## Reinforced Armor
 
 Crafted with Reinforced Alloy Ingot.
 Unbreaking IX and Protection IX enchantments.
-Cactus Armor
+
+## Cactus Armor
 
 Crafted with Cactus.
 Thorns III enchantment.
-Chain Armor
+
+## Chain Armor
 
 Vanilla Chain Armor, crafted with Chains.
-Hazmat Suit
+
+## Hazmat Suit
 
 Crafted with wool.
 Helmet bonus: breathe Underwater
-Chestplate bonus: walk through Fire
+
+## Chestplate bonus: walk through Fire
 
 Prevents you from becoming radioactive.
-Gilded Armor
+
+## Gilded Armor
 
 Crafted with Gilded Iron.
 Unbreaking VI and Protection VIII enchantments.
-12 Carat Gold Armor
+
+## 12 Carat Gold Armor
 
 Unbreaking X vanilla Gold Armor.
-Heavy Metal Armor
+
+## Heavy Metal Armor
 
 The highest Tier Armor (at the moment)
 Gives you Strength and Slowness 1
-http://i.imgur.com/gEyevam.png Magical Armor
+# Magical Armor
 
 Magical Armors are crafted in the Armor Forge.
-Ender Armor
+
+## Ender Armor
 
 Ender Lumps needed. Needed for the Magic Eye of Ender to work
 Boots bonus: No enderpearl damage.
-Slime Armor
+
+## Slime Armor
 
 Leggings bonus: Speed III
 Boots bonus: Jump Boost & No Fall damage
-Steel Slime Armor
+
+## Steel Slime Armor
 
 Slime Armor, with Unbreaking IV and Protection II enchantments.
-Glowstone Armor
+
+## Glowstone Armor
 
 Bonus (any item): Night Vision
-Boots of the Stomper
+
+## Boots of the Stomper
 
 Prevents you from taking Fall Damage.
 Makes you jump a bit when falling from a decent height.
 All Fall Damage you receive will be applied to nearby Mobs/Players.
-Magical Gadgets
-Magical Eye of Ender
+
+# Magical Gadgets
+## Magical Eye of Ender
 
 Right click to throw an Ender Pearl.
 You need to wear Ender Armor to use it.
-Elemental Staff
+
+## Elemental Staff
 
 Base item for Staffs.
 Can be infused with various magic elements to acquire a special effect.
@@ -271,11 +296,13 @@ Can be infused with various magic elements to acquire a special effect.
     Wind Staff: Right Click to launch yourself forward
     Water Staff: Right Click to extinguish yourself 
 
-Infused Magnet
+
+## Infused Magnet
 
 Hold Shift to automatically pickup all Items around you
 in a Radius of 8 Blocks.
-Scroll of Dimensional Teleposition
+
+## Scroll of Dimensional Teleposition
 
 This ancient scoll is capable of creating a temporary
 black hole which pulls nearby Entities into itself and
@@ -283,17 +310,19 @@ sends them into another Dimension where everything
 is turned around.
 
 In other words: Makes Entities turn by 180 Degrees
-Flask of Knowledge
+
+## Flask of Knowledge
 
 Right click to turn this into a Bottle of Experience
 This will take 1 XP Level from you though
-Tome of Knowledge Sharing
 
+## Tome of Knowledge Sharing
 Right Click to bind this to yourself
 When bound to a Player, someone else
 can right click it to get all Research of the first Player
-http://i.imgur.com/DS4AAEC.png Technical Components
-Battery
+
+# Technical Components
+## Battery
 
 There are two different batteries:
 
@@ -301,7 +330,7 @@ There are two different batteries:
     Gold + Magnesium: Storing 25.0J
     Note: Energy Cells can store Energy! Batteries only contain Energy you can drain
 
-Fuel Cell
+## Fuel Cell
 
 There are two different Fuel Cells:
 
@@ -311,58 +340,71 @@ There are two different Fuel Cells:
 # Usable Items
 
 Right Click to use these Items.
-Gold Pan
+
+## Gold Pan
 
 Used to pan various stuff out of Gravel.
 Right click on gravel to use.
-Grappling Hook
+
+## Grappling Hook
 
 Right click to use.
 Dropped when it hits something.
-Rag
+
+## Rag
 
 Restores 2 Hearts.
 Extinguishes Fire.
-Bandage
+
+## Bandage
 
 Restores 4 Hearts.
 Extinguishes Fire.
 Stops Bleeding.
-Splint
+
+## Splint
 
 Restores 2 Hearts.
 Fixes broken Legs.
-Vitamins
+
+## Vitamins
 
 Restores 4 Hearts.
 Extinguishes Fire.
 Cures Poison/Wither/Radiation.
-Medicine
+
+## Medicine
 
 Restores 4 Hearts.
 Extinguishes Fire.
 Cures Poison/Wither/Radiation.
 You have to drink it.
-Farmer Shoes
+
+## Farmer Shoes
 
 Prevents you from trampling your Crops.
-http://i.imgur.com/M13AJ8m.png Technical Gadgets
-Electric Jetpack
+# Technical Gadgets
+
+## Electric Jetpack
 
 Can be made out of various Materials
 Each Material has its own Capacity and Thrust.
-Armored Jetpack
+
+## Armored Jetpack
 
 Basically a tweaked Steel Jetpack with a bit
 more Protection
-Energy Cell
+
+## Energy Cell
 
 Allows you to store your Energy.
 Can be made out of various Materials to increase energy capacity.
-Parachute
+
+## Parachute
 
 Crouch to use when equipped.
-Multi Tool
+
+## Multi Tool
 
 Right Click to use/Sneak Right Click to change the Mode.
 Can be used to act as another Item
@@ -375,57 +417,71 @@ By default it can act as the following Items:
     Portable Crafter
     Consumes energy on use. Can be made out of various Materials to increase energy capacity. 
 
-Solar Helmet
+
+## Solar Helmet
 
 Wear it to charge armor and held items.
-Night Vision Goggles
+
+## Night Vision Goggles
 
 You know what it does ;)
-Jet Boots
+
+## Jet Boots
 
 Allow you to hover over the ground (staying on the same Y-Axis)
 Can be made out of various Materials to increase energy capacity, speed and accuracy.
 If the accuracy is very low, it will go more into a random direction rather than listening for your control.
-Capacitor
+
+## Capacitor
 
 Capacitors are upgraded Version of Energy Cells.
 You can right click to charge up your Armor, allowing you to charge it without a Charging Station.
-Portable GPS Tracker
+
+## Portable GPS Tracker
 
 The portable GPS Tracker is your standard device when it
 comes to GPS. It shows you all of your online Satellites and set waypoints.
-Satellite Launch Kit
+
+## Satellite Launch Kit
 
 Launches a Satellite, allowing your for further GPS Usage
 More Satellites equal more accuracy when it comes to GPS
 You need to have at least 3 Satellites to use GPS and you will
 reach 100% accuracy when having at least 6 satellites.
-GPS Marker
+
+## GPS Marker
 
 Marks your clicked Position and sets a waypoint at that Location
-GPS Security Module
+
+## GPS Security Module
 
 Automatically creates a waypoint when you die.
-GPS Transmission Module
+
+## GPS Transmission Module
 
 Required for the Usage pf Teleporters
-http://i.imgur.com/dWSDYJO.png Tools
-Smelter's Pickaxe
+# Tools
+
+## Smelter's Pickaxe
 
 Auto-smelts items.
 Can be used with Fortune.
-Lumber's Axe
+
+## Lumber's Axe
 
 Cuts the whole tree.
 Hold Shift to only break 1 block.
-Pickaxe of Containment
+
+## Pickaxe of Containment
 
 Can pickup Spawners.
-Hercules' Pickaxe
+
+## Hercules' Pickaxe
 
 Crushes mined ores into Dust.
 Unbreaking II and Efficiency IV enchantments.
-Explosive Pickaxe
+
+## Explosive Pickaxe
 
 Allows you to mine a 3 by 3 hole at once.
 
@@ -565,41 +621,41 @@ Other Resources
 
 # Crafting Components
 These items are only used for crafting purposes.
-*Basic Circuit Board
-*Advanced Circuit Board
-*Steel Plate
-*Steel Thruster
-*Power Crystal
-*Magical Lump
-*Ender Lump
-*Necrotic Skull
-*Essence of Afterlife
-*Magical Book Cover
-*Lava Crystal
-*Common Talisman
-*Raw Carbonado
-*Compressed Carbon
-*Carbon Chunk
-*Stone Chunk
-*Hook
-*Chain
-*Sifted Ore
-*Crushed Ore
-*Pulverized Ore
-*Pure Ore Cluster
-*Tiny Pile of Uranium
-*Small Chunk of Uranium - Radioactive
-*Cloth
-*Can
-*Magnet
-*Gold Block (24-Carat)
-*Electro Magnet
-*Heating Coil
-*Reinforced Plate
-*Hardened Glass
-*Solar Array
-*GPS Antenna
-*GPS Module
-*Cooling Unit
+* Basic Circuit Board
+* Advanced Circuit Board
+* Steel Plate
+* Steel Thruster
+* Power Crystal
+* Magical Lump
+* Ender Lump
+* Necrotic Skull
+* Essence of Afterlife
+* Magical Book Cover
+* Lava Crystal
+* Common Talisman
+* Raw Carbonado
+* Compressed Carbon
+* Carbon Chunk
+* Stone Chunk
+* Hook
+* Chain
+* Sifted Ore
+* Crushed Ore
+* Pulverized Ore
+* Pure Ore Cluster
+* Tiny Pile of Uranium
+* Small Chunk of Uranium - Radioactive
+* Cloth
+* Can
+* Magnet
+* Gold Block (24-Carat)
+* Electro Magnet
+* Heating Coil
+* Reinforced Plate
+* Hardened Glass
+* Solar Array
+* GPS Antenna
+* GPS Module
+* Cooling Unit
 
 Disclaimer: The contents of this page are a modified version of the original Slime Fun wiki [page](https://dev.bukkit.org/projects/slimefun/pages/wiki).
