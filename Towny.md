@@ -1,3 +1,4 @@
+![](http://towny.palmergames.com/wp-content/uploads/2013/01/townylogo.png)
 # The Hierarchy
 ## Nomads
 Nomads are simply players who are not part of any town. They are landless and their permission nodes are configurable via TownyPerms.yml. Nomads can purchase Embassy plots if they have been given towny.command.plot.claim in the Townyperms.yml
