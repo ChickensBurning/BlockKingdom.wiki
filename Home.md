@@ -1,1 +1,2 @@
-Welcome to the BlockKingdom wiki!
+![](http://blockkingdom.org/img/logo.png)
+# Wiki
