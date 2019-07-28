@@ -1,1 +1,0 @@
-The contents of this page were taken and edited from the Palmergame's Towny [wiki](http://towny.palmergames.com/towny/757-2/).
