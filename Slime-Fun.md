@@ -308,8 +308,7 @@ There are two different Fuel Cells:
     Lava: Storing 75.0J
     Uranium: Storing 200.0J
     Note: Fuel Cells only contain Energy you can drain
-
-http://i.imgur.com/ADLSigR.png Usable Items
+# Usable Items
 
 Right Click to use these Items.
 Gold Pan
@@ -429,91 +428,77 @@ Unbreaking II and Efficiency IV enchantments.
 Explosive Pickaxe
 
 Allows you to mine a 3 by 3 hole at once.
-Pickaxe of the Seeker
 
+## Pickaxe of the Seeker
 Right Click and it will point you to the nearest Ore.
-Autonomous Pickaxe
 
+## Autonomous Pickaxe
 Place this Pickaxe into a Dispenser and whenever
 the Dispenser gets activated with a Redstone Pulse
 it will break the Block in front of it and will place the Drops
 into a Chest on the opposite Side of the Dispenser.
-Autonomous Hoe
 
+## Autonomous Hoe
 Place this Hoe into a Dispenser and whenever
 the Dispenser gets activated with a Redstone Pulse
 it will harvest and replant the Block in front of it and will place the Drops
 into a Chest on the opposite Side of the Dispenser.
 Works with: Wheat, Potatoes, Carrots and Nether Warts!
-Autonomous Flint and Steel
 
+## Autonomous Flint and Steel
 Place this Flint and Steel into a Dispenser and whenever
 the Dispenser gets activated with a Redstone Pulse
 it will grab an Item from the Chest in front of it and smelts that
 Item. After that the item will be deposited into the Chest on the opposite Side.
-Cobalt Pickaxe
 
+## Cobalt Pickaxe
 Just an enchanted Iron Pickaxe.
-Pickaxe of Vein Mining
 
+## Pickaxe of Vein Mining
 Mines a whole ore vein.
-http://i.imgur.com/MPVsUjv.png Soulbound items
 
+# Soulbound items
 Soulbound items are items that stay in your inventory if you die. Soulbound items are:
+* Diamond Tools
+* Diamond Armor
+* Weapons (Diamond Sword and Bow) 
 
-    Diamond Tools
-    Diamond Armor
-    Weapons (Diamond Sword and Bow) 
-
-http://i.imgur.com/u5refbU.png Talismans
-
+# Talismans
 Talismans are special items with special effects. When you have one in your in inventory, you will have
-the associated effect as long as you have it. In some cases, the talisman can break, depending on the talisman you have.
-For every Talisman there is also a Tier 2 Version which
-works if you have it in your Ender Chest.
-Talisman of the Anvil
+the associated effect as long as you have it. In some cases, the talisman can break, depending on the talisman you have. For every Talisman there is also a Tier 2 Version which works if you have it in your Ender Chest.
 
-Prevents 1 tool from breaking
-Does not work on the Smelters Pickaxe
-Consumable
-Talisman of the Miner
+## Talisman of the Anvil
+Prevents 1 tool from breaking. Does not work on the Smelters Pickaxe. Consumable.
 
-Has a 20% chance of doubling all ores you mine.
-Not Consumable
-Talisman of the Hunter
+## Talisman of the Miner
+Has a 20% chance of doubling all ores you mine. Not Consumable.
 
-Has a 20% chance of doubling all drops from mobs you kill.
-Not Consumable
-Talisman of the Lava Walker
+## Talisman of the Hunter
+Has a 20% chance of doubling all drops from mobs you kill. Not Consumable.
 
-Sd soon as you touch Lava it gives you a Fire Resistance effect.
-Consumable
-Talisman of the Water Breather
+## Talisman of the Lava Walker
+Sd soon as you touch Lava it gives you a Fire Resistance effect. Consumable.
 
-As soon as you start drowning it gives you the ability to breath under water. Consumable
-Talisman of the Angel
+## Talisman of the Water Breather
+As soon as you start drowning it gives you the ability to breath under water. Consumable.
 
-Has a 75% chance to prevent you from taking Fall Damage. Not Consumable
-Talisman of the Firefighter
+## Talisman of the Angel
+Has a 75% chance to prevent you from taking Fall Damage. Not Consumable.
 
+## Talisman of the Firefighter
 As soon as you start burning it gives you a Fire Resistance effect. Consumable
-Talisman of the Magician
 
-Gives you a 80% Luck bonus on Enchanting.
-You will sometimes get an extra enchantment.
-Not Consumable
-Talisman of the Traveller
+## Talisman of the Magician
+Gives you a 80% Luck bonus on Enchanting. You will sometimes get an extra enchantment. Not Consumable.
 
-Gives you a 60% chance for a speed boost when you start sprinting.
-Not Consumable
-Talisman of the Warrior
+## Talisman of the Traveller
+Gives you a 60% chance for a speed boost when you start sprinting. Not Consumable.
 
-As soon as you get hit it gives you a Strenght III effect.
-Consumable
-Talisman of the Knight
+## Talisman of the Warrior
+As soon as you get hit it gives you a Strenght III effect. Consumable.
 
-As soon as you get hit it gives you a 30% chance for 5 seconds of Regeneration.
-Consumable
+## Talisman of the Knight
+As soon as you get hit it gives you a 30% chance for 5 seconds of Regeneration. Consumable.
 Talisman of the Whirlwind
 
 Has a 60% chance of reflecting a projectile around you.
@@ -616,3 +601,5 @@ These items are only used for crafting purposes.
 *GPS Antenna
 *GPS Module
 *Cooling Unit
+
+Disclaimer: The contents of this page are a modified version of the original Slime Fun wiki [page](https://dev.bukkit.org/projects/slimefun/pages/wiki).
