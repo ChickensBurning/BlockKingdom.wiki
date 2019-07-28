@@ -54,16 +54,8 @@ When a player leaves a town they do not lose ownership of their plots if those p
 ### Wilds Plots
 Wilds plots are designated with /plot set wilds
 A wilds plot allows residents to destroy the blocks found on the wild ignore ID list. This includes ores, trees, flowers, mushrooms and other harvestable blocks by default. It does not include stone, dirt, grass and other terrain blocks.
-It is useful for creating tree farms, and protecting the terrain around a town, while still allowing residents to cut trees and explore caves.
-Setting up wilds plots can be slightly complex, here are instructions.
 
-    Navigate to your towny\data\worlds\WORLDNAME.txt file
-    Set:
-        unclaimedZoneBuild=false
-        unclaimedZoneDestroy=false
-    Configure the unclaimedZoneIgnoreIds line to include the blocks you would like players to break/build.
-    Go to the Wilds plots you can set using /plot set wilds
-    Use '/plot set perm resident build on' and '/plot set perm resident destroy on' to enable residents to break/build using only the blocks in the ignoreIDs list.
+It is useful for creating tree farms, and protecting the terrain around a town, while still allowing residents to cut trees and explore caves.
 
 You can also set allies or outsiders perms if you want non-town-members to use the Wilds plots.
 Inn Plots
@@ -92,15 +84,12 @@ Jail plots are designated with /plot set jail
     Jailed players show their jailed status in the /res [playername] screen, along with the town they are jailed in.
     It is suggested you make a new town rank in the townyperms.yml called Sheriff, and give that rank the towny.command.town.toggle.jail node. Newly generated townyperms.yml files will contain this rank by default.
 
-Farm Plots
-
+### Farm Plots
 Farm plots are designated with /plot set farm
 
 A Farm plot players to only build/destroy blocks designated in the Towny Config.yml at global_town_settings.farm_plot_allow_blocks. By default this list includes "LONG_GRASS, DOUBLE_PLANT, YELLOW_FLOWER, RED_ROSE, PUMPKIN_STEM, MELON_STEM, BEETROOT_BLOCK, CARROT, POTATO, CROPS, MELON_BLOCK, PUMPKIN".
 
 Who can build/destroy these blocks is still determined by the plot's perm line seen in the /plot perm screen. This means that if B=rao, anyone can plant/place the allowed blocks in the plot. If the B=r-- then only town residents can plant/place the allowed blocks.
-
-If admins want, they can add SOIL to the allowed blocks list, which will allow anyone allowed via the perm line to also make soil with a hoe. By default SOIL is not included and only admins/mayors/assistants will be able to create soil with a hoe. Towny already protects soil from being stomped into grass, so soil will only return to dirt if it is not irrigated.
 
 Farm plots also allow town residents to kill animals in the plot. The list of animals is set in the config at global_town_settings.farm_animals. By default this list includes "PIG,COW,CHICKEN,SHEEP,MOOSHROOM".
 Bank Plots
@@ -112,29 +101,9 @@ Outposts
 
 Normally townblocks are claimed around the home block, always connected to the town. To claim a townblock out in the wilderness, a mayor or assistant must claim an outpost.
 
-In order for players to claim outposts, the config must be set to allow_outposts: true and players require towny.town.claim.outpost in their permission node group.
+The outpost list can be viewed by using /town outpost list command. 
 
-The outpost list can be viewed by using /town outpost list command.
-
-An admin can configure how many outposts a player can claim, this is set in your permissions plugin's info/option/meta node section using the towny_maxoutposts: {number} info node. See here.
-
-Alternatively, as of 0.93.0.0, you can use the TownLevels and NationLevel's maxoutpost values to give larger towns more outposts to claim, and bonus outposts to towns in nations. This requires enabling the feature in the config.yml at global_town_settings.limit_outposts_using_town_and_nation_levels.
-
-    Towns which are over their outpost limit can be punished by disabling their ability to use those newer outposts, this can be turned on in the config.yml at global_townSettings.over_outpost_limits_stops_teleports.
-
-An admin can also set a number of residents required by a town before they can claim outposts, using the minimum_amount_of_residents_in_town_for_outpost setting. By default there is no resident requirement.
-
-Outposts cannot be claimed too close to other home blocks, just like when a mayor starts a town they cannot be too close. The exact number is set in the config.yml at min_distance_from_town_homeblock: 5. In the default setting an outpost cannot be claimed within 5 townblocks of any other homeblock. You can also configure how close an outpost can get to any other town's plots using town.min_distance_for_outpost_from_plot.
-
-You can also set the cost of claiming an outpost in the config.yml at price_outpost: 500.0.
-
-Outposts can be teleported to, mayors set the spawn point of the outpost when they claim it or using '/town set outpost'. Players teleport to the outpost using '/town outpost x|name|name:x'
-
-    with x being a number 1 - however many outposts the town has
-    where name is the plot name of the outpost (seen in /t outpost list)
-    where name:1asdasda - useful for when a plot name begins with a number. 
-
-Selling Land
+## Selling Land
 
 Land is sold by Mayors to Residents that are a part of their town. using_economy: true must be set in config.yml in order for costs to be applied. Mayors have a command used in game to set the cost of all the plots that are set for sale hence-forth.
 
@@ -156,56 +125,11 @@ Reverting unclaimed townblocks to their original state on unclaim
 
 When a town plot is unclaimed (by a player or through upkeep) it will slowly begin to revert to a pre town state. Blocks will slowly change back to whatever blocks we're present at the moment the town block was claimed. A townblock must revert completely before the snapshot of the townblock is removed. If townblock is reclaimed mid-revert, a new snapshot is not taken and if the townblock is unclaimed again it will revert to the original snapshot.
 
-    Disabling this feature is done in the towny\data\worlds\worldname.txt @ usingPlotManagementRevert=false
-    or by using '/tw toggle revertunclaim' while standing in the world you want to toggle it in.
-    Disabling this feature for new worlds is done in the config at new_world_settings.plot_management.revert_on_unclaim.enabled
-
-You can configure certain block types you don't want restored to prevent players exploiting regen for diamond ores.
-
-    Block types to not restore are configured in block_ignore in the worlds txt file data/worlds/worldname.txt
-    Defaults for new worlds are set in the config at new_world_settings.plot_management.revert_on_unclaim.block_ignore:
-
-Deleting pre-defined blockIDs on unclaim
-
-When a town plot is unclaimed (by a player or through upkeep) block IDs matching a list will be deleted within that townblock. This can be useful for deleting all signs within a townblock, ensuring any chests locked with Lockette or Deadbolt signs are unlocked.
-
-    Disabling this feature is done in the towny\data\worlds\worldname.txt @ usingPlotManagementdelete=false
-    Disabling this feature for new worlds is done in the config at new_world_settings.plot_management.block_delete.enabled
-
-You can configure the list of blockIDs to be removed on a per-world basis.
-
-    The blockIDs listed in the towny\data\worlds\worldname.txt @ plotManagementDeleteIds= will be removed from the townblock.
-    Defaults for new worlds are set in the config at new_world_settings.plot_management.block_delete.unclaim_delete
-
 Plot-Owners' and Mayors' /plot clear command
 
 A feature available only to Town Mayors on public town land: /plot clear. This command is meant to be used after a plot was personally owned by a resident, who either moved to another plot or left town. By default this list includes only signs, useful for mayors to remove sign-protection on doors, chests, furnaces, dispensers and trapdoors given via Lockette or Deadbolt.
 
-    Disabling this feature is done in the in the towny\data\worlds\worldname.txt @ usingPlotManagementMayorDelete=false
-    Disabling this feature for new worlds is done in the config at new_world_settings.plot_management.mayor_plotblock_delete.enabled
-
-You configure the list of blockIDs to be removed when this command is used.
-
-    The list of blockIDs is listed in the towny\data\worlds\worldname.txt @ plotManagementMayorDelete=WALL_SIGN,SIGN_POST
-    Defaults for new worlds are set in the config.yml at new_world_settings.plot_management.mayor_plotblock_delete.mayor_plot_delete
-
-As of Towny 0.79.1.0, players can use this command within plots they personally own.
-Wilderness Regeneration
-
-A simple wild_revert_on_mob_explosion option. Will regenerate explosions on a timer.
-As of Towny 0.79.1.0 You can now add any entities here you want explosions to revent for in the wilderness (includes Creeper,EnderCrystal,EnderDragon,Fireball,SmallFireball,TNTPrimed).
-These settings are copied to the individual world files, so you must make changes per world.
-
-    Disabling this feature is done in the in the towny\data\worlds\worldname.txt @ usingPlotManagementWildRegen=true
-    or by using '/tw toggle revertexpl' while standing in the world you want to toggle it in.
-    Disabling this feature for new worlds is done in the config at new_world_settings.plot_management.wild_revert_on_mob_explosion.enabled
-
-You can configure how quickly the blocks will regenerate, specifically how much time in between each block being reverted.
-
-    The timer is changed in the towny\data\worlds\worldname.txt @ usingPlotManagementWildRegenDelay=5
-    The default for new worlds is set in the config.yml at new_world_settings.plot_management.wild_revert_on_mob_explosion.delay
-
-How Towny Lets Players Protect Their Blocks
+# How Towny Lets Players Protect Their Blocks
 
 Towny's genius is the way it lets players protect themselves. An admin doesn't need to go around protecting land for players, and players can't run rampant claiming massive amounts of land without working for it and building their towns.
 
@@ -259,7 +183,7 @@ The 4 permission-types available are Build, Destroy, Switch and Itemuse.
         using bottles.
         .... or any other type of item which is used in some manner.
 
-Perm-Groups
+# Perm-Groups
 
 Each permission-type has 3 perm-groups to which the pemissions can be set for, these are displayed on your /resident perm line as FAO and stand for Friend, Ally, Outsider.
 For residents the Friend group consists of a player's friend list.
@@ -437,7 +361,8 @@ To prevent townbanks from being exploited an admin can use two options:
     Admins can use '/ta toggle withdraw' to prevent mayors and kings from removing money from their bank.
 
 As of Towny 0.82.0.0 and onwards the cap on banks is a hard cap and does not allow any money to be added to the town/nation banks if it would put the bank over the limit. This does not remove money from town/nation banks which are already over the limit.
-Towny War
+
+#Towny War
 
 There are two distinct towny war modes. Flag war is no longer supported or receiving updates.
 /ta toggle war (Event War)
