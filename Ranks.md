@@ -1,8 +1,5 @@
-# Donator Ranks
+# Donator Ranks (Under Construction)
 All ranks are subject to future changes with permissions and pricing. Head to https://blockkingdom.org/store.html to buy the paid ranks!
-==============
-Under Construction
-==============
 ## Jade:
 - /hat
 - /feed
@@ -35,9 +32,8 @@ Under Construction
 - 8 sethomes
 - 6 more particles and 10 more styles
 - Keep XP on death
-# Voting Ranks
+# Voting Ranks (Under Construction)
 The server will count every vote that you make on each voting site we are on. Vote everyday to get some rewards and also a rank for every time you reach the required milestone for it! The votes needed for each milestone rank is listed in parentheses.
-==============================
 ## Member (Free): 
 - 1 sethome
 - /wild
