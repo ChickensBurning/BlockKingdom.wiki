@@ -6,6 +6,7 @@ In order for us to review and implement your feature into the server, your custo
 1. The custom item/sound must be appropriate. We will not tolerate discriminatory, derogatory items.
 2. The texture must fit the 16x16 dimensions requirement and must be a .png file. Any larger dimension will result the submission in being denied.
 3. Any sound file you give to us must have proper documentation of ownership and other legalities.
+4. Make a lore for the item/sound. In order for us to implement it, we must know what are your goals for this item to manifest on the server. Please be creative about it. 
 
 # How to create a custom texture
 
