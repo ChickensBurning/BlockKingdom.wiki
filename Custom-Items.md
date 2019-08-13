@@ -13,4 +13,5 @@ To create a custom texture, use a 3rd party software to edit your texture. A sit
 
 ## [Optional] Creation of the .json file (3D Texture Modeling)
 Disclaimer: This is for expert resource pack creators. Be wary of how much time this will take to create!
+
 You are also able to create custom 3D textures with the help of external 3rd party software! An extensive guide to available on SkyFin Media's video [here](https://www.youtube.com/watch?v=VXEzgim9jlc).
