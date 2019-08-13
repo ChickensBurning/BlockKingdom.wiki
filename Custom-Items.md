@@ -1,5 +1,5 @@
 # Overview
-Want to add your own custom items to the server to improve gameplay? Follow this guide on how to add your very own custom texture or custom sounds to the server!
+Want to add your own custom items to the server to improve gameplay? Follow this guide on how to add your very own custom texture or custom sounds to the server! The server uses a custom resource pack that is compatible with other resource packs, as it only creates new textures and does not replace any existing blocks or textures. In order to submit your submissions, the following criteria must be met and submitted to (TBA) for review.
 
 ## Requirements & Checklist
 In order for us to review and implement your feature into the server, your custom item/sound must abide to these requirements:
