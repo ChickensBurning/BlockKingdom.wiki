@@ -15,3 +15,13 @@ To create a custom texture, use a 3rd party software to edit your texture. A sit
 Disclaimer: This is for expert resource pack creators. Be wary of how much time this will take to create!
 
 You are also able to create custom 3D textures with the help of external 3rd party software! An extensive guide to available on SkyFin Media's video [here](https://www.youtube.com/watch?v=VXEzgim9jlc).
+
+# How to create a custom sound
+
+To create a custom sound, you must create your own sound/music in order for it to be added to the server. If you are interested in suggesting mainstream music, please inquire the staff for this request on (TBA). Files must be .ogg files, and you have to convert them into .ogg if you have .mp3 files. 
+
+## Pairing your custom sound(s) with your custom item
+
+If you wish to pair your custom sound(s) with your custom item, you must label your sound variants with a template such as this: 
+* <custom_item_name>.<special_effect_name>
+You are able to add up to 4 different sound variants. The only requirement is that it does not exceed the max time limit of 4 seconds. 
