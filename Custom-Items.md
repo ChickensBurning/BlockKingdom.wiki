@@ -1,0 +1,1 @@
+Want to add your own custom items to the server to improve gameplay? Follow this guide on how to add your very own custom texture or custom sounds to the server!
