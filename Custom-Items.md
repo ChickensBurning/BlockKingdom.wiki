@@ -10,3 +10,7 @@ In order for us to review and implement your feature into the server, your custo
 # How to create a custom texture
 
 To create a custom texture, use a 3rd party software to edit your texture. A site such as [NovaSkin's Resource Pack Creator](https://minecraft.novaskin.me/resourcepacks) will allow you to create custom textures easily without the worry of making the dimensions correct. Make sure to save it as a .png file!
+
+## [Optional] Creation of the .json file (3D Texture Modeling)
+Disclaimer: This is for expert resource pack creators. Be wary of how much time this will take to create!
+You are also able to create custom 3D textures with the help of external 3rd party software! An extensive guide to available on SkyFin Media's video [here](https://www.youtube.com/watch?v=VXEzgim9jlc).
