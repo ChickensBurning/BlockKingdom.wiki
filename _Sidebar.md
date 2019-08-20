@@ -9,7 +9,11 @@
 ### Development
 - [GitHub](https://github.com/ChickensBurning/BlockKingdom/wiki/GitHub)
 # Website
+- [Donating](https://github.com/ChickensBurning/BlockKingdom/wiki/Donating)
+- [Voting](https://github.com/ChickensBurning/BlockKingdom/wiki/Voting)
+- [Live Map](https://github.com/ChickensBurning/BlockKingdom/wiki/Live-Map)
 # Discord
 # Staff
 ### Procedures
 ### Tools
+- [Core Protect](https://github.com/ChickensBurning/BlockKingdom/wiki/Core-Protect)
