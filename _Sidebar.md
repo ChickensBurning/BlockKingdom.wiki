@@ -1,4 +1,5 @@
 # General
+- [About Us](https://github.com/ChickensBurning/BlockKingdom/wiki/About-Us)
 - [Ranks](https://github.com/ChickensBurning/BlockKingdom/wiki/Ranks)
 - [FAQ](https://github.com/ChickensBurning/BlockKingdom/wiki/FAQ)
 # Server
