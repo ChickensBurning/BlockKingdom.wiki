@@ -6,6 +6,7 @@
 - [Auction House](https://github.com/ChickensBurning/BlockKingdom/wiki/Auction-House)
 - [McMMO](https://github.com/ChickensBurning/BlockKingdom/wiki/McMMO)
 - [Slime Fun](https://github.com/ChickensBurning/BlockKingdom/wiki/Slime-Fun)
+- [Towny](https://github.com/ChickensBurning/BlockKingdom/wiki/Towny)
 ### Development
 - [GitHub](https://github.com/ChickensBurning/BlockKingdom/wiki/GitHub)
 # Website
