@@ -15,7 +15,7 @@
 - [Map](https://github.com/ChickensBurning/BlockKingdom/wiki/Map)
 # Discord
 - [Tickets](https://github.com/ChickensBurning/BlockKingdom/wiki/Tickets)
-- Rythmn
+- Bots
 # Development
 - [Contributing](https://github.com/ChickensBurning/BlockKingdom/wiki/Contributing)
 - Reporting Bugs
