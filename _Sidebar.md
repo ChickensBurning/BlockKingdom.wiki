@@ -19,6 +19,7 @@
 # Development
 - [Contributing](https://github.com/ChickensBurning/BlockKingdom/wiki/Contributing)
 - Reporting Bugs
+- Suggesting Enhancements
 # Staff
 ### Procedures
 ### Tools
