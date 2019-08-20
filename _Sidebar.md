@@ -15,8 +15,8 @@
 - [Map](https://github.com/ChickensBurning/BlockKingdom/wiki/Map)
 # Discord
 # Development
-- [GitHub](https://github.com/ChickensBurning/BlockKingdom/wiki/GitHub)
-- Plugins
+- [Contributing](https://github.com/ChickensBurning/BlockKingdom/wiki/Contributing)
+- Reporting Bugs
 # Staff
 ### Procedures
 ### Tools
