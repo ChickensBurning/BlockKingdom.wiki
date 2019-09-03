@@ -24,6 +24,8 @@ All ranks are subject to future changes with permissions and pricing. Head to ht
 - /hat
 - /workbench
 #### Perks
+- Custom Nickname
+- Gold "Garnet" title
 - 3 Max Jobs
 - 5 Sethomes
 - 15 Particles & 1 Styles
