@@ -1,37 +1,165 @@
 # Donator Ranks (Under Construction)
 All ranks are subject to future changes with permissions and pricing. Head to https://blockkingdom.org/store.html to buy the paid ranks!
 ## Jade:
-- /hat
-- /feed
-- /workbench
-- 3 maxjobs
-- 4 sethomes
-- 5 particles and 1 style
+#### Commands
 - /condense
+- /feed
+- /hat
+- /workbench
+#### Perks
+- 3 Max Jobs
+- 4 Sethomes
+- 5 Particles & 1 Styles
+#### Pets
+- Cow
+- Pig
+- Sheep
 ## Garnet:
-- 5 sethomes
-- 10 more particles
+#### Commands
 - /back (not on death)
+- /condense
+- /feed
+- /hat
+- /workbench
+#### Perks
+- 3 Max Jobs
+- 5 Sethomes
+- 15 Particles & 1 Styles
+#### Pets
+- Cow
+- Mooshroom
+- Pig
+- Sheep
+- Skeleton
+- Zombie
 ## Amethyst:
-- /kit Amethyst
-- 6 sethomes
-- 10 more particles
+#### Commands
+- /back (not on death)
 - /chestsort
+- /condense
+- /feed
+- /hat
+- /workbench
+#### Perks
+- 3 Max Jobs
+- 6 Sethomes
+- 25 Particles & 1 Styles
+#### Kits
+- /kit amethyst
+#### Pets
+- Blaze
+- Cow
+- Mooshroom
+- Pig
+- Sheep
+- Skeleton
+- Spider
+- Wolf
+- Zombie
 ## Diamond:
-- /repair (1 hour cooldown)
-- 4 max jobs
-- 10 more particles
+#### Commands
+- /back (Not on Death)
+- /chestsort
 - /ci (Clear Inventory)
+- /condense
+- /feed
+- /hat
+- /repair (Hour Cooldown)
+- /workbench
+#### Perks
+- 4 Max Jobs
+- 7 Sethomes
+- 25 Particles & 1 Styles
+#### Kits
+- /kit amethyst
+- /kit diamond
+#### Pets
+- Baby Chicken
+- Baby Cow
+- Baby Sheep
+- Baby Zombie
+- Baby Pig
+- Blaze
+- Cow
+- Mooshroom
+- Pig
+- Sheep
+- Skeleton
+- Spider
+- Wolf
+- Zombie
 ## Sapphire:
+#### Commands
+- /back (Not on Death)
+- /chestsort
+- /ci (Clear Inventory)
+- /condense
+- /feed
+- /hat
+- /repair (Hour Cooldown)
+- /workbench
+#### Perks
+- 4 Max Jobs
+- 7 Sethomes
+- 25 Particles & 9 Styles
+#### Kits
+- /kit amethyst
+- /kit diamond
 - /kit sapphire
-- 7 sethomes
-- /dynmap hide/show - Able to hide yourself from Dynmap
-- 10 more particles and 8 more styles
+#### Pets
+- Baby Chicken
+- Baby Cow
+- Baby Sheep
+- Baby Zombie
+- Baby Pig
+- Blaze
+- Cow
+- Mooshroom
+- Pig
+- Sheep
+- Skeleton
+- Spider
+- Wolf
+- Zombie
 ## Ruby:
-- 5 max jobs
-- 8 sethomes
-- 6 more particles and 10 more styles
-- Keep XP on death
+#### Commands
+- /back (Not on Death)
+- /chestsort
+- /ci (Clear Inventory)
+- /condense
+- /feed
+- /hat
+- /repair (Hour Cooldown)
+- /workbench
+#### Perks
+- 5 Max Jobs
+- 8 Sethomes
+- 31 Particles & 19 Styles
+- Keep EXP on Death
+#### Kits
+- /kit amethyst
+- /kit diamond
+- /kit sapphire
+#### Pets
+- Baby Chicken
+- Baby Cow
+- Baby Sheep
+- Baby Zombie
+- Baby Pig
+- Blaze
+- Cow
+- Donkey
+- Enderman
+- Horse
+- Magma Cube
+- Mooshroom
+- Pig
+- Sheep
+- Skeleton
+- Snowman
+- Spider
+- Wolf
+- Zombie
 # Voting Ranks (Under Construction)
 The server will count every vote that you make on each voting site we are on. Vote everyday to get some rewards and also a rank for every time you reach the required milestone for it! The votes needed for each milestone rank is listed in parentheses.
 ## Member (Free): 
