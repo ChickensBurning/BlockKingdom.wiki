@@ -5,8 +5,10 @@ All ranks are subject to future changes with permissions and pricing. Head to ht
 - /condense
 - /feed
 - /hat
-- /workbench
+- /workbench (/wb)
 #### Perks
+- Custom Nickname
+- Dark green "Jade" Title
 - 3 Max Jobs
 - 4 Sethomes
 - 5 Particles & 1 Styles
