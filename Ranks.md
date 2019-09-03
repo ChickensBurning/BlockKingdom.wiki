@@ -162,39 +162,128 @@ All ranks are subject to future changes with permissions and pricing. Head to ht
 - Zombie
 # Voting Ranks (Under Construction)
 The server will count every vote that you make on each voting site we are on. Vote everyday to get some rewards and also a rank for every time you reach the required milestone for it! The votes needed for each milestone rank is listed in parentheses.
-## Member (Free): 
-- 1 sethome
-- /wild
-- /kit Member
-- /rtp
-- 2 max jobs
+## Member (Free):
+#### Commands
 - /ah
--  /dynmap [show/hide] (Hide yourself from the dynmap on the website)
+- /dynmap [show/hide] (Map Toggle)
+- /rtp
+#### Perks
+- 2 Max Jobs
+- 1 Sethome
+#### Kits
+- /kit member
 ## Silver (10):
-- Ability to create a town.
-- /kit Silver
-- Ability to sell items on /ah.
-- Ability to use /shop
-- 2 sethomes
+#### Commands
+- /ah
+- /dynmap [show/hide] (Map Toggle)
+- /rtp
+- /shop
+- /towny (/tgui main)
+#### Perks
+- 2 Max Jobs
+- 2 Sethomes
+#### Kits
+- /kit member
+- /kit silver
 ## Gold (30):
-- 3 max jobs
-- 2 auctionhouse slots
+#### Commands
+- /ah
+- /dynmap [show/hide] (Map Toggle)
+- /rtp
+- /shop
+- /towny (/tgui main)
+#### Perks
+- 3 Max Jobs
+- 2 Sethomes
+- 2 Auction Slots
+#### Kits
+- /kit member
+- /kit silver
 ## Platinum (70):
+#### Commands
+- /ah
+- /dynmap [show/hide] (Map Toggle)
+- /rtp
+- /shop
+- /towny (/tgui main)
+#### Perks
+- 3 Max Jobs
+- 3 Sethomes
+- 3 Auction Slots
+#### Kits
+- /kit member
+- /kit silver
+- /kit platinum
 - /kit Platinum
-- 3 auctionhouse slots
-- 3 sethomes
 ## Crystal: (120):
+#### Commands
+- /ah
+- /dynmap [show/hide] (Map Toggle)
 - /feed
-- /workbench
-- 4 max jobs
-- 4 sethomes
+- /rtp
+- /shop
+- /towny (/tgui main)
+- /workbench (/wb)
+#### Perks
+- 4 Max Jobs
+- 4 Sethomes
+- 3 Auction Slots
+#### Kits
+- /kit member
+- /kit silver
+- /kit platinum
 ## Master (190):
-- /repair (1 hour cooldown)
-- 4 auctionhouse slots
-- 5 sethomes
+#### Commands
+- /ah
+- /dynmap [show/hide] (Map Toggle)
+- /feed
+- /repair (Hour Cooldown)
+- /rtp
+- /shop
+- /towny (/tgui main)
+- /workbench (/wb)
+#### Perks
+- 4 Max Jobs
+- 5 Sethomes
+- 4 Auction Slots
+#### Kits
+- /kit member
+- /kit silver
+- /kit platinum
 ## Champion (260):
-- 5 max jobs
-- 6 sethomes
+#### Commands
+- /ah
+- /dynmap [show/hide] (Map Toggle)
+- /feed
+- /repair (Hour Cooldown)
+- /rtp
+- /shop
+- /towny (/tgui main)
+- /workbench (/wb)
+#### Perks
+- 5 Max Jobs
+- 6 Sethomes
+- 4 Auction Slots
+#### Kits
+- /kit member
+- /kit silver
+- /kit platinum
 ## Legend (350):
-- /kit Legend
-- 7 sethomes
+#### Commands
+- /ah
+- /dynmap [show/hide] (Map Toggle)
+- /feed
+- /repair (Hour Cooldown)
+- /rtp
+- /shop
+- /towny (/tgui main)
+- /workbench (/wb)
+#### Perks
+- 5 Max Jobs
+- 7 Sethomes
+- 4 Auction Slots
+#### Kits
+- /kit member
+- /kit silver
+- /kit platinum
+- /kit legend
