@@ -45,6 +45,8 @@ All ranks are subject to future changes with permissions and pricing. Head to ht
 - /hat
 - /workbench
 #### Perks
+- Custom Nickname
+- Pink "Amethyst" Title
 - 3 Max Jobs
 - 6 Sethomes
 - 25 Particles & 1 Styles
@@ -71,6 +73,8 @@ All ranks are subject to future changes with permissions and pricing. Head to ht
 - /repair (Hour Cooldown)
 - /workbench
 #### Perks
+- Custom Nickname
+- Light Blue "Diamond" Title
 - 4 Max Jobs
 - 7 Sethomes
 - 25 Particles & 1 Styles
@@ -103,6 +107,8 @@ All ranks are subject to future changes with permissions and pricing. Head to ht
 - /repair (Hour Cooldown)
 - /workbench
 #### Perks
+- Custom Nickname
+- Dark Blue "Sapphire" Title
 - 4 Max Jobs
 - 7 Sethomes
 - 25 Particles & 9 Styles
@@ -136,6 +142,8 @@ All ranks are subject to future changes with permissions and pricing. Head to ht
 - /repair (Hour Cooldown)
 - /workbench
 #### Perks
+- Custom Nickname
+- Dark Red "Ruby" Title
 - 5 Max Jobs
 - 8 Sethomes
 - 31 Particles & 19 Styles
