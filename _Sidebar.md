@@ -6,6 +6,7 @@
 # Server
 ### Plugins
 - [Auction House](https://github.com/ChickensBurning/BlockKingdom/wiki/Auction-House)
+- [LWC](https://github.com/ChickensBurning/BlockKingdom/wiki/LWC)
 - [McMMO](https://github.com/ChickensBurning/BlockKingdom/wiki/McMMO)
 - [Slime Fun](https://github.com/ChickensBurning/BlockKingdom/wiki/Slime-Fun)
 - [Towny](https://github.com/ChickensBurning/BlockKingdom/wiki/Towny)
