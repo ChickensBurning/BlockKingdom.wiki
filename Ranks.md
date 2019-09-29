@@ -103,6 +103,7 @@ All ranks are subject to future changes with permissions and pricing. Head to ht
 - /ci (Clear Inventory)
 - /condense
 - /feed
+- /fly (Town Only)
 - /hat
 - /repair (Hour Cooldown)
 - /workbench
@@ -138,6 +139,7 @@ All ranks are subject to future changes with permissions and pricing. Head to ht
 - /ci (Clear Inventory)
 - /condense
 - /feed
+- /fly (Town Only)
 - /hat
 - /repair (Hour Cooldown)
 - /workbench
