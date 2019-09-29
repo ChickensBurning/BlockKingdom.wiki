@@ -287,6 +287,7 @@ The server will count every vote that you make on each voting site we are on. Vo
 - /ah
 - /dynmap [show/hide] (Map Toggle)
 - /feed
+- /fly (Town Only)
 - /repair (Hour Cooldown)
 - /rtp
 - /shop
